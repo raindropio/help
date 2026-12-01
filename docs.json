@@ -243,9 +243,12 @@
 		{"source": "/automation", "destination": "/integrations/ifttt"},
 		{"source": "/third-party-apps", "destination": "/integrations"},
 		{"source": "/mcp", "destination": "/integrations/mcp"},
-		{"source": "/api", "destination": "/integrations/api"},
+		{"source": "/api", "destination": "/integrations#build-your-own"},
+		{"source": "/integrations/api", "destination": "/integrations#build-your-own"},
 		{"source": "/ai-suggestions", "destination": "/stella"},
-		{"source": "/permanent-copy", "destination": "/web-archive"}
+		{"source": "/permanent-copy", "destination": "/web-archive"},
+		{"source": "/changelog-android", "destination": "/changelog/android"},
+		{"source": "/changelog-ios", "destination": "/changelog/ios"}
 	],
 
 	"integrations": {
