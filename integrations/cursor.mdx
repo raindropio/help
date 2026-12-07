@@ -10,14 +10,16 @@ title: "Cursor"
 
 ## Connecting
 
-Go to **Settings → MCP → Add new MCP Server**, or add to `.cursor/mcp.json`:
+<Steps>
+	<Step>
+		Open [Raindrop.io in the Cursor Marketplace](https://cursor.com/marketplace/raindrop)
+	</Step>
+	<Step>
+		Click **Add to Cursor**. If you see **Sign In To Add** instead, sign in to your Cursor account first
+	</Step>
+	<Step>
+		Authorize Raindrop.io in the browser
+	</Step>
+</Steps>
 
-```json
-{
-	"mcpServers": {
-		"raindrop": {
-			"url": "https://api.raindrop.io/rest/v2/ai/mcp"
-		}
-	}
-}
-```
+<Tip>You can also add it without leaving the editor: type `/add-plugin raindrop` in the Cursor chat.</Tip>
