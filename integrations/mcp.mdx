@@ -25,6 +25,8 @@ On first connection your browser will open to authorize access to your Raindrop.
 
 ## Supported clients
 
+With any client below you just sign in to your Raindrop.io account in the browser. No token needed. Pick yours for the setup steps.
+
 <CardGroup cols={1}>
 	<Card title="Claude" icon="/assets/icon-claude.svg" href="/integrations/claude" horizontal>
 		Web, desktop, mobile, and Claude Code
@@ -54,13 +56,44 @@ On first connection your browser will open to authorize access to your Raindrop.
 
 ## Other MCP clients
 
-Hundreds of other tools now support MCP servers. You can configure them to use Raindrop.io MCP server with the following settings:
+Your client is not in the list? Add the server manually. In the MCP settings of your client enter:
+
+- **URL:** `https://api.raindrop.io/rest/v2/ai/mcp`
+- **Header:** `Authorization: Bearer <your-token>`
+
+Some clients have a **Token** (or **API key**) field instead of headers. Paste only the token there, without `Bearer`.
+
+<Accordion title="Getting a token" icon="key">
+	<Steps>
+		<Step>
+			Open [Settings → Integrations](https://app.raindrop.io/settings/integrations)
+		</Step>
+		<Step>
+			In the **For Developers** section click **Create new app**, enter any name and click **Create**
+		</Step>
+		<Step>
+			Click the app you just created
+		</Step>
+		<Step>
+			Click **Create test token** and confirm
+		</Step>
+		<Step>
+			Copy the token
+		</Step>
+	</Steps>
+
+	<Warning>Anyone with this token has full access to your Raindrop.io account. Keep it private. To revoke it, open the app again and click **Reset test token**.</Warning>
+</Accordion>
+
+### Clients without remote server support
+
+Some clients can only run MCP servers as a local command. Use the [mcp-remote](https://www.npmjs.com/package/mcp-remote) bridge with these settings (requires [Node.js](https://nodejs.org)). No token needed, your browser will open to sign in:
 
 - **Command:** `npx`
 - **Arguments:** `-y mcp-remote https://api.raindrop.io/rest/v2/ai/mcp`
 - **Environment:** None
 
-For cloud-based or other hosted clients not listed on this page, please reach out to [info@raindrop.io](mailto:info@raindrop.io) so we can enable support.
+Still can't connect? Reach out to [info@raindrop.io](mailto:info@raindrop.io).
 
 ## Available tools
 
@@ -129,7 +162,7 @@ The server exposes the following tools. Read-only tools only fetch data; the res
 	</Accordion>
 
 	<Accordion title="Can I authenticate with my own API keys or OAuth access tokens?">
-		Yes. You can pass your [Raindrop.io API](https://developer.raindrop.io) token directly in the `Authorization: Bearer <your-token>` header instead of using the interactive OAuth flow.
+		Yes. Pass your token in the `Authorization: Bearer <your-token>` header instead of signing in through the browser. See [Getting a token](#getting-a-token). Access tokens from the [Raindrop.io API](https://developer.raindrop.io) work too.
 	</Accordion>
 
 	<Accordion title="I'm using WSL on Windows, and seeing an error">
