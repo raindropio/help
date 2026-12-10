@@ -248,7 +248,12 @@
 		{"source": "/ai-suggestions", "destination": "/stella"},
 		{"source": "/permanent-copy", "destination": "/web-archive"},
 		{"source": "/changelog-android", "destination": "/changelog/android"},
-		{"source": "/changelog-ios", "destination": "/changelog/ios"}
+		{"source": "/changelog-ios", "destination": "/changelog/ios"},
+		{"source": "/limits", "destination": "/limitations"},
+		{"source": "/pro", "destination": "/premium-features"},
+		{"source": "/search", "destination": "/using-search"},
+		{"source": "/article/27-enabling-the-share-extension-in-ios", "destination": "/mobile-app"},
+		{"source": "/article/17-importing-bookmarks", "destination": "/import"}
 	],
 
 	"integrations": {
