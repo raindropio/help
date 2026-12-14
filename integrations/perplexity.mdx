@@ -1,0 +1,99 @@
+---
+title: "Perplexity"
+---
+
+<Frame style={{padding: '48px'}}>
+	<img src="/assets/icon-perplexity.svg" style={{width: '80px', height: '80px'}} />
+</Frame>
+
+[Perplexity](https://www.perplexity.ai/) is an AI answer engine. With this integration it can search, read, and organize your bookmarks via [MCP](/integrations/mcp).
+
+Answers can combine what you already saved with fresh results from the web. And [Perplexity Computer](https://www.perplexity.ai/computer), the agent for multi-step tasks, can save and sort bookmarks for you while it works.
+
+<Callout icon="badge-check" color="#FFC107" iconType="regular">
+	On the Raindrop.io free plan, the Perplexity connector is limited: text and semantic search are not available.
+	To get full access, consider upgrading to a Raindrop.io [Pro plan](/premium-features).
+</Callout>
+
+## Connecting
+
+<Steps>
+	<Step>
+		Open [Raindrop.io in Perplexity Plugins](https://www.perplexity.ai/plugins/connectors/raindrop_mcp)
+	</Step>
+	<Step>
+		Click **Connect**
+	</Step>
+	<Step>
+		Authorize Raindrop.io in the browser
+	</Step>
+</Steps>
+
+You only need to connect once. After that Raindrop.io is available in Perplexity on the web, in the desktop apps, and on iOS and Android.
+
+<Note>On Perplexity Enterprise an administrator decides which connectors are available to the organization. After that each member connects their own Raindrop.io account.</Note>
+
+## Using Raindrop.io in Perplexity
+
+Mention Raindrop.io in your question, or pick it yourself to make sure Perplexity uses it:
+
+- **Search:** click **+** in the search bar and choose **Use a plugin**, or type `@` and select **Raindrop.io**
+- **Computer:** type `/` and select **Raindrop.io** under **Plugins**
+
+Perplexity asks for your approval before making changes to your library.
+
+## Ideas
+
+### Finding what you saved
+
+```text wrap
+Using Raindrop.io, find the articles I saved about sourdough baking and summarize the main tips.
+```
+
+### Researching with your bookmarks
+
+```text wrap
+Compare what I saved in my Raindrop.io collection "Standing desks" with current reviews on the web. Which model should I buy?
+```
+
+### Saving research sources
+
+```text wrap
+Research the best budget travel routes in Japan and save the most useful sources to Raindrop.io, in a collection called "Japan trip".
+```
+
+### Cleaning up your library
+
+```text wrap
+Go through my Unsorted bookmarks in Raindrop.io. Move each one to the collection that fits best and add tags.
+```
+
+Change the topic, [collection](/collections), or [tags](/tags) in the message to fit your needs.
+
+## FAQ
+
+<AccordionGroup>
+	<Accordion title="Why doesn't Perplexity use my bookmarks?">
+		Start from the main search bar, click **+**, choose **Use a plugin** and select **Raindrop.io**. Or type `@` and select **Raindrop.io** in your question.
+
+		The **Academic** view only searches scholarly sources, so connected apps may not work there.
+
+		If it still doesn't help, open [Plugins](https://www.perplexity.ai/computer/plugins), go to the **Installed** tab, open Raindrop.io, click **Disconnect** and then **Connect** again.
+	</Accordion>
+
+	<Accordion title="I see Upgrade required instead of Connect">
+		Your Perplexity plan doesn't include this connector. Some connectors in Perplexity are limited to Pro, Max, or Enterprise plans.
+	</Accordion>
+
+	<Accordion title="Does it work in the mobile app?">
+		Yes. Connect once and Raindrop.io is available in your Perplexity account on the web, in the desktop apps, and on iOS and Android. You can also connect right from the mobile app: open **Plugins** and search for Raindrop.io.
+	</Accordion>
+
+	<Accordion title="Can Perplexity change or delete my bookmarks?">
+		Yes, if you ask for it. It can save new bookmarks, edit them, move them between collections, and manage tags and highlights. Perplexity shows an approval card before making changes. Deleted bookmarks go to Trash in Raindrop.io first.
+	</Accordion>
+
+	<Accordion title="How do I disconnect Raindrop.io from Perplexity?">
+		Open [Plugins](https://www.perplexity.ai/computer/plugins), go to the **Installed** tab, open Raindrop.io and click **Disconnect**.
+	</Accordion>
+</AccordionGroup>
